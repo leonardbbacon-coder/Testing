@@ -12,7 +12,7 @@ window.onload = () => {
 // TYPEWRITER EFFECT
 // ==========================
 function typeMessage() {
-    const text = "For Gia";
+    const text = "Nagawa ko na to sa tagal mo";
     const title = document.getElementById("title");
     let i = 0;
     function type() {
